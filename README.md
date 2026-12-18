@@ -5,14 +5,11 @@ CADT — Statistical Data Analysis final project. Lecturer: Asst. Prof. Dr. PHAU
 ## Report and slides
 | Deliverable | Link |
 |---|---|
-| Final report (draft) | <https://claude.ai/artifact/CyDArJp6kFJzXTEi1cwSQx> |
-| Presentation slides (12 slides, speaker notes included) | <https://claude.ai/artifact/P3XPpCy9jqymwwBCE6j8Af> |
-| Presentation slides — Google Slides copy (anyone with the link can open it) | <https://docs.google.com/presentation/d/1rfottGwbeLziSDwkBW0RbV32cMlkdBl9B6kS_HUiVFQ/edit?usp=sharing> |
+| Final report (Google Docs) | <https://docs.google.com/document/d/1N0eDRhUkjT3kVqrGerKet9oKa8elatUUDOZTLr-g6Ac/edit?usp=sharing> |
+| Presentation slides (Google Slides, 12 slides, speaker notes included) | <https://docs.google.com/presentation/d/1rfottGwbeLziSDwkBW0RbV32cMlkdBl9B6kS_HUiVFQ/edit?usp=sharing> |
 
-The two claude.ai pages are private: ask the owner to share them with you from each page's **Share** menu. Export the
-report as PDF and the slides as PowerPoint or PDF from **Share › Export**. The Google Slides file is a separate copy of
-the deck: edits there and on the claude.ai deck do not sync, so agree on which one the team edits. If the analysis
-changes, update the numbers in the report and the slides.
+Anyone with the link can open both files. Export the report as PDF from **File › Download › PDF Document**. If the
+analysis changes, update the numbers in the report and the slides.
 
 ## How to run
 
