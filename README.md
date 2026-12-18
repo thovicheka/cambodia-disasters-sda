@@ -2,6 +2,15 @@
 
 CADT — Statistical Data Analysis final project. Lecturer: Asst. Prof. Dr. PHAUK Sokkhey.
 
+## Report and slides
+| Deliverable | Link |
+|---|---|
+| Final report (draft) | <https://claude.ai/artifact/CyDArJp6kFJzXTEi1cwSQx> |
+| Presentation slides (12 slides, speaker notes included) | <https://claude.ai/artifact/P3XPpCy9jqymwwBCE6j8Af> |
+
+Both are private: ask the owner to share them with you from each page's **Share** menu. Export the report as PDF and the
+slides as PowerPoint or PDF from **Share › Export**. If the analysis changes, update the numbers in both.
+
 ## How to run
 
 You need **Python 3.10 – 3.14** (check with `python --version`; on macOS/Linux it may be `python3`).
@@ -113,5 +122,5 @@ only one person edits `Cambodia_Disasters_SDA.ipynb` at a time (notebooks merge 
 
 ## Still to do
 - Team review of the results and of the 5 changes above
-- Final report (10–15 page PDF), with a contribution % table and an AI-use statement
-- 10-minute slide deck
+- Report: fill in member names and contribution % (Appendix A), check the AI-use statement, export to PDF
+- Slides: fill in team names and presentation date on the cover, rehearse with the speaker notes
