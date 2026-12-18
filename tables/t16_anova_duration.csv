@@ -1,0 +1,6 @@
+Outcome,Test,Statistic,df,p-value,Effect size,Decision
+log1p(duration),Levene (equal variances),46.3393001572671,,1.1738626931285203e-35,,Reject H0
+log1p(duration),Shapiro–Wilk on residuals,0.6253281353956492,,1.398522464800148e-41,,Reject H0
+log1p(duration),One-way ANOVA,810.9192176797062,4.0,3.1624465043345124e-307,η² = 0.770,Reject H0
+log1p(duration),Welch ANOVA,554.8237929627824,326.1827292914036,4.247474190987555e-144,,Reject H0
+log1p(duration),Kruskal–Wallis,804.7638215074559,4.0,7.136297730977033e-173,ε² = 0.827,Reject H0

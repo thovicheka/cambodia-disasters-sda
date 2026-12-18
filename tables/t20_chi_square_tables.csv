@@ -1,0 +1,8 @@
+,observed,observed,expected,expected,std_residual,std_residual
+season,Dry (Nov–Apr),Wet (May–Oct),Dry (Nov–Apr),Wet (May–Oct),Dry (Nov–Apr),Wet (May–Oct)
+event,,,,,,
+Flood,21,336,131.8,225.2,-9.65,7.38
+Fire,421,282,259.5,443.5,10.02,-7.67
+Storm,161,268,158.4,270.6,0.21,-0.16
+Drought,39,196,86.8,148.2,-5.13,3.92
+Lightning,134,244,139.5,238.5,-0.47,0.36

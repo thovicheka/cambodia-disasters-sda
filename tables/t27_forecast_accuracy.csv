@@ -1,0 +1,4 @@
+Model,RMSE,MAE
+SARIMA,10.95,8.46
+Seasonal naïve,12.67,9.92
+Holt–Winters,14.58,11.77

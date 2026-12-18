@@ -1,0 +1,8 @@
+Variable,VIF
+log_crops_ha,1.28
+log_houses_destroyed,1.29
+log_houses_damaged,1.25
+log_evacuated,1.52
+log_deaths,1.18
+log_roads_m,1.63
+log_lost_cattle,1.15

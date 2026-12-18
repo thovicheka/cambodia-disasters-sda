@@ -1,0 +1,5 @@
+Event,Poisson model,Observed share
+P(X = 0),0.038,0.406
+P(X ≥ 1),0.962,0.594
+P(X ≥ 5),0.234,0.24
+P(X ≥ 10),0.002,0.135

@@ -1,0 +1,10 @@
+Variable,n,Pearson r (log1p),p (Pearson),Spearman ρ,p (Spearman)
+evacuated,2219,0.4632,0.0,0.3397,0.0
+roads_m,2219,0.4266,0.0,0.2925,0.0
+duration_d,992,0.3313,0.0,0.2899,0.0
+houses_damaged,2219,0.3458,0.0,0.2193,0.0
+houses_destroyed,2219,0.1807,0.0,0.1654,0.0
+crops_ha,2219,0.3217,0.0,0.1481,0.0
+lost_cattle,2219,0.1771,0.0,0.0626,0.0032
+deaths,2219,0.195,0.0,-0.0437,0.0395
+injured,2219,0.0185,0.3847,-0.0532,0.0122

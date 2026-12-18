@@ -1,0 +1,10 @@
+Step,Count
+Raw records,8913
+Exact duplicates removed,84
+Clean records,8829
+Columns dropped (empty),4
+Records with unknown day,2667
+Records with unknown month (excluded from monthly analysis),11
+Records with duration not recorded (0 → missing),4696
+Implausible crop values set to missing,3
+Disaster occurrences (event × province × month),2219

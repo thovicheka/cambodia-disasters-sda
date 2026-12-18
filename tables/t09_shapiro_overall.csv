@@ -1,0 +1,7 @@
+Variable,Scale,n,W,p-value,Skewness,Decision
+Victims,raw,787,0.2757,0.0,6.8405,Reject H0
+Victims,log,787,0.9562,0.0,0.4564,Reject H0
+Crop damage,raw,465,0.5121,0.0,4.0792,Reject H0
+Crop damage,log,465,0.9787,0.0,-0.4602,Reject H0
+Duration,raw,992,0.4477,0.0,3.9999,Reject H0
+Duration,log,992,0.659,0.0,1.2151,Reject H0

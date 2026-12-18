@@ -1,0 +1,6 @@
+Outcome,Test,Statistic,df,p-value,Effect size,Decision
+log1p(crop damage),Levene (equal variances),727.889541206354,,0.0,,Reject H0
+log1p(crop damage),Shapiro–Wilk on residuals,0.7118156908292894,,4.7420528004995414e-51,,Reject H0
+log1p(crop damage),One-way ANOVA,703.8844342431,4.0,0.0,η² = 0.573,Reject H0
+log1p(crop damage),Welch ANOVA,292.5544725390484,698.1779021870243,1.2741428840056346e-147,,Reject H0
+log1p(crop damage),Kruskal–Wallis,1313.3665493008982,4.0,4.2081795228145643e-283,ε² = 0.624,Reject H0

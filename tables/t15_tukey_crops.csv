@@ -1,0 +1,11 @@
+group1,group2,meandiff,p-adj,lower,upper,reject
+Drought,Fire,-4.7745,0.0,-5.1822,-4.3668,True
+Drought,Flood,0.5821,0.0044,0.1276,1.0366,True
+Drought,Lightning,-4.7515,0.0,-5.2009,-4.302,True
+Drought,Storm,-4.6599,0.0,-5.099,-4.2208,True
+Fire,Flood,5.3567,0.0,5.005,5.7083,True
+Fire,Lightning,0.0231,0.9998,-0.322,0.3681,False
+Fire,Storm,0.1147,0.8795,-0.2168,0.4461,False
+Flood,Lightning,-5.3336,0.0,-5.7329,-4.9343,True
+Flood,Storm,-5.242,0.0,-5.6296,-4.8544,True
+Lightning,Storm,0.0916,0.9657,-0.2901,0.4733,False

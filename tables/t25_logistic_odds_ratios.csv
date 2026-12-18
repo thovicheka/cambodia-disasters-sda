@@ -1,0 +1,8 @@
+,Odds ratio,95% CI low,95% CI high,p-value
+Intercept,0.0832,0.0482,0.1437,0.0
+Hazard: Fire,0.3341,0.1967,0.5673,0.0
+Hazard: Storm,0.3072,0.1831,0.5156,0.0
+Hazard: Lightning,51.5846,30.4692,87.3332,0.0
+Season: Wet (May–Oct),1.6634,1.1772,2.3504,0.0039
+log_houses_destroyed,1.3974,1.2364,1.5794,0.0
+log_victims,1.1752,1.1204,1.2326,0.0
