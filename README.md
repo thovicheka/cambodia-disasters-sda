@@ -7,9 +7,12 @@ CADT — Statistical Data Analysis final project. Lecturer: Asst. Prof. Dr. PHAU
 |---|---|
 | Final report (draft) | <https://claude.ai/artifact/CyDArJp6kFJzXTEi1cwSQx> |
 | Presentation slides (12 slides, speaker notes included) | <https://claude.ai/artifact/P3XPpCy9jqymwwBCE6j8Af> |
+| Presentation slides — Google Slides copy (anyone with the link can open it) | <https://docs.google.com/presentation/d/1rfottGwbeLziSDwkBW0RbV32cMlkdBl9B6kS_HUiVFQ/edit?usp=sharing> |
 
-Both are private: ask the owner to share them with you from each page's **Share** menu. Export the report as PDF and the
-slides as PowerPoint or PDF from **Share › Export**. If the analysis changes, update the numbers in both.
+The two claude.ai pages are private: ask the owner to share them with you from each page's **Share** menu. Export the
+report as PDF and the slides as PowerPoint or PDF from **Share › Export**. The Google Slides file is a separate copy of
+the deck: edits there and on the claude.ai deck do not sync, so agree on which one the team edits. If the analysis
+changes, update the numbers in the report and the slides.
 
 ## How to run
 
