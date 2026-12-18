@@ -7,8 +7,9 @@ CADT — Statistical Data Analysis final project. Lecturer: Asst. Prof. Dr. PHAU
 |---|---|
 | Final report (Google Docs) | <https://docs.google.com/document/d/1N0eDRhUkjT3kVqrGerKet9oKa8elatUUDOZTLr-g6Ac/edit?usp=sharing> |
 | Presentation slides (Google Slides, 12 slides, speaker notes included) | <https://docs.google.com/presentation/d/1rfottGwbeLziSDwkBW0RbV32cMlkdBl9B6kS_HUiVFQ/edit?usp=sharing> |
+| Statistics explained (website: what each method is for, its formula, our result and what it means) | <https://vicheese.tailf7f350.ts.net/sda/> |
 
-Anyone with the link can open both files. Export the report as PDF from **File › Download › PDF Document**. If the
+Anyone with the link can open all three. Export the report as PDF from **File › Download › PDF Document**. If the
 analysis changes, update the numbers in the report and the slides.
 
 ## How to run
