@@ -33,6 +33,7 @@
 # ## 0. Setup
 
 # %%
+import sys
 import warnings
 from pathlib import Path
 
@@ -41,6 +42,7 @@ import pandas as pd
 import matplotlib.pyplot as plt
 import matplotlib.dates as mdates
 import seaborn as sns
+from IPython.display import display
 from scipy import stats
 import statsmodels.api as sm
 import statsmodels.formula.api as smf
@@ -60,8 +62,15 @@ pd.set_option("display.width", 160)
 pd.set_option("display.max_columns", 40)
 pd.set_option("display.float_format", lambda x: f"{x:,.3f}")
 
-RAW_FILE = Path("data/raw/di_report-cambodia.xls")
-DATA_DIR, FIG_DIR, TAB_DIR = Path("data"), Path("figures"), Path("tables")
+# Windows terminals may not be UTF-8; make sure symbols like χ², λ and → can be printed
+if hasattr(sys.stdout, "reconfigure"):
+    sys.stdout.reconfigure(encoding="utf-8")
+
+# All paths are relative to the project folder, so the code works from any working directory
+BASE = Path(__file__).resolve().parent if "__file__" in globals() else Path.cwd()
+RAW_FILE = BASE / "data" / "raw" / "di_report-cambodia.xls"
+DATA_DIR, FIG_DIR, TAB_DIR = BASE / "data", BASE / "figures", BASE / "tables"
+assert RAW_FILE.exists(), f"Raw data not found at {RAW_FILE} — open/run this from the project folder"
 for d in (DATA_DIR, FIG_DIR, TAB_DIR):
     d.mkdir(exist_ok=True)
 
@@ -464,7 +473,7 @@ plt.show()
 fig, axes = plt.subplots(1, 2, figsize=(12, 4.5))
 for ax, (c, lab) in zip(axes, [("log_crops_ha", "log1p(crop damage, ha)"),
                                ("log_duration_d", "log1p(duration, days)")]):
-    sns.boxplot(data=occ, x="event", y=c, order=HAZARD_ORDER, palette=HAZARD_COLORS,
+    sns.boxplot(data=occ, x="event", y=c, order=HAZARD_ORDER, hue="event", hue_order=HAZARD_ORDER, palette=HAZARD_COLORS, legend=False, dodge=False,
                 ax=ax, fliersize=2, linewidth=1)
     ax.set(xlabel="", ylabel=lab, title=lab + " by hazard")
     ax.tick_params(axis="x", rotation=40)

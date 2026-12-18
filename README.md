@@ -3,11 +3,73 @@
 CADT — Statistical Data Analysis final project. Lecturer: Asst. Prof. Dr. PHAUK Sokkhey.
 
 ## How to run
+
+You need **Python 3.10 – 3.14** (check with `python --version`; on macOS/Linux it may be `python3`).
+Get it from <https://www.python.org/downloads/> — on Windows, tick **"Add python.exe to PATH"** in the installer.
+
+### 1. Get the project
 ```bash
-pip install -r requirements.txt
-jupyter notebook Cambodia_Disasters_SDA.ipynb     # then Kernel → Restart & Run All (≈1 min)
+git clone https://github.com/thovicheka/cambodia-disasters-sda.git
+cd cambodia-disasters-sda
 ```
-`analysis.py` holds the same code as the notebook, as a plain script.
+(or download the ZIP from GitHub, unzip it, and open a terminal **inside** the unzipped folder)
+
+### 2. Create a virtual environment and install the packages (one time only)
+
+**Windows (PowerShell or Command Prompt)**
+```bat
+python -m venv .venv
+.venv\Scripts\activate
+pip install -r requirements.txt
+```
+If PowerShell says "running scripts is disabled", run this once and try again:
+`Set-ExecutionPolicy -Scope CurrentUser RemoteSigned`
+
+**macOS / Linux**
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+```
+
+**Anaconda users:** open *Anaconda Prompt*, `cd` into the folder, and just run `pip install -r requirements.txt`.
+
+### 3. Run it
+```bash
+jupyter notebook Cambodia_Disasters_SDA.ipynb    # then Kernel → Restart & Run All (≈ 1 min)
+```
+or, without Jupyter, run the same code as a plain script:
+```bash
+python analysis.py
+```
+Next time, only activate the environment (`.venv\Scripts\activate` or `source .venv/bin/activate`) and run step 3.
+
+**VS Code:** open the folder, open the notebook, and pick the `.venv` interpreter as the kernel (top-right).
+
+### 4. Check that it worked
+The last line printed by the notebook/script must be:
+```
+Final model: SARIMA;  forecast total for 2016 = 305 occurrences (reported in the file: 45)
+```
+and `tables/` (28 files) and `figures/` (19 files) are regenerated. If you see this, your results are the same as
+everyone else's. (Tested on Python 3.11 with the oldest allowed package versions and on Python 3.13/3.14 with the newest.
+Only fonts in the figures and the last decimal places of a few numbers can differ between laptops.)
+
+### Troubleshooting
+| Problem | Fix |
+|---|---|
+| `ModuleNotFoundError: No module named 'statsmodels'` (or pandas, …) in Jupyter | The notebook is using a different Python than the one you installed into. Activate `.venv` **before** starting `jupyter notebook`, or choose the `.venv` kernel in VS Code |
+| `ImportError: Missing optional dependency 'xlrd'` | `pip install -r requirements.txt` was not run inside the active environment |
+| `Raw data not found at …` | Run from inside the project folder, and don't move or rename `data/raw/di_report-cambodia.xls` |
+| `pip` not found / `python` opens the Microsoft Store (Windows) | Reinstall Python from python.org with "Add python.exe to PATH" ticked, then open a new terminal |
+
+### Working on it as a team
+Running the notebook rewrites every file in `tables/`, `figures/` and `data/`, and the notebook's own outputs.
+To avoid merge conflicts, **don't commit those regenerated files unless you changed the analysis**, and agree that
+only one person edits `Cambodia_Disasters_SDA.ipynb` at a time (notebooks merge badly). To throw away regenerated outputs:
+`git checkout -- tables figures data Cambodia_Disasters_SDA.ipynb` (this also discards your notebook edits).
+
+`analysis.py` holds the same code as the notebook — if you change one, change the other.
 
 ## Folder contents
 | Path | What it is |
